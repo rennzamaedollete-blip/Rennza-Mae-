@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoLife | Living Greener, Together</title>
+<style>
+  :root { --green:#2e7d32; --light:#e8f5e9; --dark:#1b3a1e; --accent:#f9a825; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:system-ui,sans-serif; color:var(--dark); line-height:1.6; }
+  header { background:var(--green); color:#fff; padding:1rem 2rem; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; }
+  header h1 { font-size:1.5rem; }
+  nav a { color:#fff; text-decoration:none; margin-left:1.5rem; font-weight:500; }
+  nav a:hover { color:var(--accent); }
+  .hero { background:linear-gradient(135deg,#2e7d32,#81c784); color:#fff; text-align:center; padding:6rem 2rem; }
+  .hero h2 { font-size:2.8rem; margin-bottom:1rem; }
+  .hero p { max-width:600px; margin:0 auto 2rem; font-size:1.2rem; }
+  .btn { background:var(--accent); color:var(--dark); padding:.8rem 2rem; border-radius:30px; text-decoration:none; font-weight:700; display:inline-block; }
+  section { padding:4rem 2rem; max-width:1100px; margin:auto; }
+  section h3 { text-align:center; font-size:2rem; color:var(--green); margin-bottom:2rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.5rem; }
+  .card { background:var(--light); padding:1.5rem; border-radius:12px; }
+  .card h4 { margin-bottom:.5rem; color:var(--green); }
+  .stats { background:var(--dark); color:#fff; max-width:none; text-align:center; }
+  .stats .grid { max-width:1000px; margin:auto; }
+  .stats strong { font-size:2.5rem; color:var(--accent); display:block; }
+  form { max-width:500px; margin:auto; display:grid; gap:1rem; }
+  input, textarea { padding:.8rem; border:1px solid #aaa; border-radius:8px; font:inherit; }
+  button { background:var(--green); color:#fff; border:0; padding:.8rem; border-radius:8px; font-size:1rem; cursor:pointer; }
+  footer { background:var(--green); color:#fff; text-align:center; padding:1.5rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌿 EcoLife</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#events">Events</a>
+    <a href="#join">Join</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Living Greener, Together</h2>
+  <p>EcoLife connects neighbors to reduce waste, protect nature, and build a healthier community.</p>
+  <a class="btn" href="#join">Join the Community</a>
+</div>
+
+<section id="about">
+  <h3>About EcoLife</h3>
+  <p style="text-align:center;max-width:700px;margin:auto;">
+    We are a community-led movement. Small daily actions, shared by many neighbors, create lasting change for our environment.
+  </p>
+</section>
+
+<section id="programs">
+  <h3>Our Programs</h3>
+  <div class="grid">
+    <div class="card"><h4>♻️ Recycling Drives</h4><p>Monthly collection points for plastics, paper, and e-waste.</p></div>
+    <div class="card"><h4>🌳 Tree Planting</h4><p>Help restore green spaces in our streets and parks.</p></div>
+    <div class="card"><h4>🥬 Community Garden</h4><p>Grow and share fresh, local produce with neighbors.</p></div>
+    <div class="card"><h4>📚 Eco Workshops</h4><p>Learn composting, upcycling, and energy saving.</p></div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="grid">
+    <div><strong>500+</strong>Members</div>
+    <div><strong>2,000</strong>Trees Planted</div>
+    <div><strong>10 tons</strong>Waste Recycled</div>
+  </div>
+</section>
+
+<section id="events">
+  <h3>Upcoming Events</h3>
+  <div class="grid">
+    <div class="card"><h4>Beach &amp; Park Cleanup</h4><p>Saturday, 7:00 AM. Gloves and bags provided.</p></div>
+    <div class="card"><h4>Composting 101</h4><p>Sunday, 2:00 PM. Free hands-on workshop.</p></div>
+    <div class="card"><h4>Swap &amp; Share Market</h4><p>Bring items you no longer need, take what you do.</p></div>
+  </div>
+</section>
+
+<section id="join">
+  <h3>Join EcoLife</h3>
+  <form onsubmit="event.preventDefault();alert('Thank you for joining EcoLife!');this.reset();">
+    <input type="text" placeholder="Your name" required>
+    <input type="email" placeholder="Email address" required>
+    <textarea rows="4" placeholder="How would you like to help?"></textarea>
+    <button type="submit">Sign Me Up</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 EcoLife Community. Together for a greener tomorrow.</p>
+</footer>
+
+</body>
+</html>
